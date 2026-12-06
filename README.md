@@ -101,3 +101,15 @@ CI（`.github/workflows/check.yml`）在 ubuntu/windows × node 20/22 四个组�
 ## 许可
 
 MIT。txid 算法移植自 npm `x-client-transaction-id` 0.3.2（MIT, github.com/Lqm1/x-client-transaction-id），去掉了它的 linkedom 依赖。
+
+## 来源与免责声明
+
+<!-- repository-notice:start -->
+> **本项目简介**：DSH 的 X 搜索与读取工具：推文搜索、用户资料、时间线和对话串。
+>
+> **来源**：本仓库为 DeepSeek Harness 提供独立工具；交易标识算法移植来源为 [Lqm1/x-client-transaction-id](https://github.com/Lqm1/x-client-transaction-id) 0.3.2（MIT），保留相关署名；与 X 或 DeepSeek 无官方隶属或背书关系。
+>
+> **许可**：采用 [MIT](LICENSE)，推文、图片和其他平台内容仍归各自权利人所有。
+>
+> **免责声明**：平台操作仅查询，认证设置仍会读写本机配置；请使用本人或获授权的 Cookie 并保护凭据，遵守平台条款和内容使用权。接口更新、限流和登录失效会影响结果，不保证检索完整性或账号安全。内容按“现状”提供，不作担保；保证排除与责任范围以适用法律及已有许可为准，不排除法定责任，也不增加与许可证冲突的限制。权利问题可通过[本仓库 Issue](https://github.com/wuyaomin248-stack/dsh-x-search/issues)联系。
+<!-- repository-notice:end -->
